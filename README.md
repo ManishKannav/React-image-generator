@@ -59,10 +59,8 @@ A modern React app that generates images from natural language descriptions usin
 
 ---
 
-## 🙋‍♂️ Author
 
-Made with ❤️ by [ShubhamG2004](https://github.com/ShubhamG2004)
 
 ---
 
-Feel free to suggest improvements or open issues!
+
